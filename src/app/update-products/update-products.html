@@ -1,0 +1,18 @@
+<div class="maincontainer">
+  <div class="card">
+    <form [formGroup]="productForm" (ngSubmit)="update()">
+      <h3 class="title">Update Product</h3>
+
+      <label>ID</label>
+      <input type="text" formControlName="id" required/>
+
+      <label>Name</label>
+      <input type="text" formControlName="name" required/>
+
+      <label>Price</label>
+      <input type="text" formControlName="price" required/>
+
+      <button type="submit" class="btn-update">Update</button>    
+    </form>
+  </div>
+</div>
